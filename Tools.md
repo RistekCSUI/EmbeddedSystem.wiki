@@ -1,5 +1,3 @@
-## Tools
-
 [tools/] (https://github.com/RistekCSUI/EmbeddedSystem/tree/master/EmbeddedSystem-2015/tools) folder contains files for writing c code to arduino
 
 ### Usage
